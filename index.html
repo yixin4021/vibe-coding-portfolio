@@ -60,7 +60,7 @@
         <h2 class="section-title">项目作品</h2>
         <p class="section-desc">从 0 到 1 构建的 AI 产品项目，覆盖 Agent、RAG、Prompt 工程等方向</p>
         <div class="project-grid">
-            <div class="project-card">
+            <div class="project-card" data-project="fastgpt">
                 <div class="project-header">
                     <span class="project-icon">🤖</span>
                     <span class="project-status">进行中</span>
@@ -78,10 +78,10 @@
                     <div><strong>85%</strong><small>准确率</small></div>
                     <div><strong>4轮</strong><small>迭代</small></div>
                 </div>
-                <a href="#" class="project-link">查看详情 →</a>
+                <a href="javascript:void(0)" class="project-link" onclick="openModal('fastgpt')">查看详情 →</a>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-project="kg-rag">
                 <div class="project-header">
                     <span class="project-icon">📖</span>
                     <span class="project-status">已完成</span>
@@ -99,10 +99,10 @@
                     <div><strong>0.947</strong><small>F1</small></div>
                     <div><strong>5种</strong><small>Prompt</small></div>
                 </div>
-                <a href="#" class="project-link">查看详情 →</a>
+                <a href="javascript:void(0)" class="project-link" onclick="openModal('kg-rag')">查看详情 →</a>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-project="parts-agent">
                 <div class="project-header">
                     <span class="project-icon">🔧</span>
                     <span class="project-status">已完成</span>
@@ -120,10 +120,10 @@
                     <div><strong>90%</strong><small>SQL准确率</small></div>
                     <div><strong>3s</strong><small>响应</small></div>
                 </div>
-                <a href="#" class="project-link">查看详情 →</a>
+                <a href="javascript:void(0)" class="project-link" onclick="openModal('parts-agent')">查看详情 →</a>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-project="promptforge">
                 <div class="project-header">
                     <span class="project-icon">⚡</span>
                     <span class="project-status">进行中</span>
@@ -141,7 +141,7 @@
                     <div><strong>5个</strong><small>模型</small></div>
                     <div><strong>4h→1h</strong><small>PRD</small></div>
                 </div>
-                <a href="#" class="project-link">查看详情 →</a>
+                <a href="javascript:void(0)" class="project-link" onclick="openModal('promptforge')">查看详情 →</a>
             </div>
         </div>
     </section>
@@ -290,10 +290,20 @@
             <p>🚀 何仕凌 · AI Native Product Manager</p>
             <p class="footer-desc">用 Vibe Coding 的方式构建 AI 产品 · 持续迭代中</p>
             <div class="footer-links">
+                <a href="https://github.com/yixin4021" target="_blank">GitHub 主页</a>
+                <span class="footer-sep">·</span>
                 <a href="#home">回到顶部</a>
             </div>
         </div>
     </footer>
+
+    <!-- 项目详情弹窗 -->
+    <div id="projectModal" class="modal-overlay" onclick="closeModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
