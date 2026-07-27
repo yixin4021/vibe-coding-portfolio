@@ -43,6 +43,17 @@ document.querySelectorAll('.project-card, .skill-card, .prompt-category, .badcas
     observer.observe(el);
 });
 
+// ===== 事件监听：查看详情按钮 =====
+document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.project-link[data-project]').forEach(function(link) {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            var projectId = this.getAttribute('data-project');
+            openModal(projectId);
+        });
+    });
+});
+
 // ===== 项目详情弹窗 =====
 const projectData = {
     'fastgpt': {
