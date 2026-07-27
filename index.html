@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>何仕凌 | Vibe Coding 作品集</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">🚀 何仕凌</a>
+            <div class="nav-links">
+                <a href="#home">首页</a>
+                <a href="#projects">项目</a>
+                <a href="#prompts">Prompt 库</a>
+                <a href="#skills">技能仓库</a>
+                <a href="#badcases">Badcase 反思</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>AI Native Product Manager</h1>
+            <p class="hero-subtitle">用 Vibe Coding 的方式构建 AI 产品</p>
+            <div class="hero-tags">
+                <span class="tag">Claude Code</span>
+                <span class="tag">Cursor</span>
+                <span class="tag">DeepSeek</span>
+                <span class="tag">RAG</span>
+                <span class="tag">Agent</span>
+                <span class="tag">Prompt Engineering</span>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num">4</span>
+                    <span class="stat-label">AI 项目</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">80+</span>
+                    <span class="stat-label">Prompt 模板</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">4</span>
+                    <span class="stat-label">Skill 模块</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">3500+</span>
+                    <span class="stat-label">行代码</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目展示 -->
+    <section id="projects" class="section">
+        <h2 class="section-title">项目作品</h2>
+        <p class="section-desc">从 0 到 1 构建的 AI 产品项目，覆盖 Agent、RAG、Prompt 工程等方向</p>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-icon">🤖</span>
+                    <span class="project-status">进行中</span>
+                </div>
+                <h3>企业智能问答 Agent</h3>
+                <p>基于 FastGPT 架构改造的企业级智能问答系统。支持文档上传、语义检索、引用溯源、多轮对话。</p>
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Streamlit</span>
+                    <span>TF-IDF</span>
+                    <span>DeepSeek</span>
+                </div>
+                <div class="project-metrics">
+                    <div><strong>300+</strong><small>QA 对</small></div>
+                    <div><strong>85%</strong><small>准确率</small></div>
+                    <div><strong>4轮</strong><small>迭代</small></div>
+                </div>
+                <a href="#" class="project-link">查看详情 →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-icon">📖</span>
+                    <span class="project-status">已完成</span>
+                </div>
+                <h3>知识图谱 + RAG 问答系统</h3>
+                <p>基于华为昇腾 + OpenPangu-7B 构建的工业知识图谱问答系统。5 种 Prompt 策略对比实验。</p>
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Neo4j</span>
+                    <span>OpenPangu</span>
+                    <span>RAG</span>
+                </div>
+                <div class="project-metrics">
+                    <div><strong>913</strong><small>实体</small></div>
+                    <div><strong>0.947</strong><small>F1</small></div>
+                    <div><strong>5种</strong><small>Prompt</small></div>
+                </div>
+                <a href="#" class="project-link">查看详情 →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-icon">🔧</span>
+                    <span class="project-status">已完成</span>
+                </div>
+                <h3>零件成本管理 Agent</h3>
+                <p>基于 Streamlit + DeepSeek 的 B 端成本分析系统。NL→SQL 自然语言查询 + BOM 递归解析。</p>
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Streamlit</span>
+                    <span>NL2SQL</span>
+                    <span>DeepSeek</span>
+                </div>
+                <div class="project-metrics">
+                    <div><strong>4层</strong><small>BOM</small></div>
+                    <div><strong>90%</strong><small>SQL准确率</small></div>
+                    <div><strong>3s</strong><small>响应</small></div>
+                </div>
+                <a href="#" class="project-link">查看详情 →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-icon">⚡</span>
+                    <span class="project-status">进行中</span>
+                </div>
+                <h3>PromptForge AI PM 工作台</h3>
+                <p>产品经理专属 AI 工具台。6 类 PM 模板 + 5 模型对比 + PRD 生成 + 竞品分析。</p>
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Streamlit</span>
+                    <span>Multi-LLM</span>
+                    <span>Prompt</span>
+                </div>
+                <div class="project-metrics">
+                    <div><strong>6类</strong><small>模板</small></div>
+                    <div><strong>5个</strong><small>模型</small></div>
+                    <div><strong>4h→1h</strong><small>PRD</small></div>
+                </div>
+                <a href="#" class="project-link">查看详情 →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prompt 库 -->
+    <section id="prompts" class="section section-alt">
+        <h2 class="section-title">Prompt 库</h2>
+        <p class="section-desc">按任务类型分类的 Prompt 模板，经过实战验证和 Badcase 迭代优化</p>
+        <div class="prompt-categories">
+            <div class="prompt-category">
+                <h3>🎯 Planner 规划类</h3>
+                <div class="prompt-item">
+                    <span class="prompt-name">需求拆解 Prompt</span>
+                    <p>将用户需求拆解为功能模块，输出结构化需求清单</p>
+                </div>
+                <div class="prompt-item">
+                    <span class="prompt-name">任务规划 Prompt</span>
+                    <p>将复杂任务拆解为可执行的子任务序列，含依赖关系</p>
+                </div>
+            </div>
+
+            <div class="prompt-category">
+                <h3>🌊 Storm 发散类</h3>
+                <div class="prompt-item">
+                    <span class="prompt-name">头脑风暴 Prompt</span>
+                    <p>针对给定主题生成多个创意方案，鼓励发散思维</p>
+                </div>
+                <div class="prompt-item">
+                    <span class="prompt-name">用户场景 Prompt</span>
+                    <p>基于产品功能生成用户使用场景，覆盖边缘情况</p>
+                </div>
+            </div>
+
+            <div class="prompt-category">
+                <h3>🔍 Clear 严谨类</h3>
+                <div class="prompt-item">
+                    <span class="prompt-name">PRD 生成 Prompt</span>
+                    <p>基于需求描述生成结构化 PRD 文档，含功能清单和验收标准</p>
+                </div>
+                <div class="prompt-item">
+                    <span class="prompt-name">竞品分析 Prompt</span>
+                    <p>对比多个竞品的功能、体验、商业模式，输出分析矩阵</p>
+                </div>
+            </div>
+
+            <div class="prompt-category">
+                <h3>✅ Checker 验证类</h3>
+                <div class="prompt-item">
+                    <span class="prompt-name">输出验证 Prompt</span>
+                    <p>检查 LLM 输出是否符合格式要求和内容约束</p>
+                </div>
+                <div class="prompt-item">
+                    <span class="prompt-name">Badcase 分析 Prompt</span>
+                    <p>分析失败案例的根因，输出改进建议</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能仓库 -->
+    <section id="skills" class="section">
+        <h2 class="section-title">Skill 模块仓库</h2>
+        <p class="section-desc">将 AI 工具使用经验沉淀为可复用的 Skill 模块</p>
+        <div class="skill-grid">
+            <div class="skill-card">
+                <div class="skill-icon">📋</div>
+                <h3>PRD-Generator</h3>
+                <p>输入一句话需求，输出完整 PRD 文档。包含背景、用户画像、功能清单、交互流程、数据埋点。</p>
+                <div class="skill-tags"><span>PRD</span><span>文档生成</span></div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🔬</div>
+                <h3>Competitor-Analyzer</h3>
+                <p>输入竞品 URL，自动抓取功能列表并生成对比矩阵。支持多维度评估。</p>
+                <div class="skill-tags"><span>竞品分析</span><span>数据采集</span></div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">📊</div>
+                <h3>Data-Insight</h3>
+                <p>输入数据集，自动生成分析报告。识别趋势、异常、关联性，输出可执行建议。</p>
+                <div class="skill-tags"><span>数据分析</span><span>洞察</span></div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🐛</div>
+                <h3>Badcase-Collector</h3>
+                <p>收集 LLM 输出的失败案例，自动分类问题类型，生成优化建议。</p>
+                <div class="skill-tags"><span>Badcase</span><span>Prompt优化</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Badcase 反思 -->
+    <section id="badcases" class="section section-alt">
+        <h2 class="section-title">Badcase 反思记录</h2>
+        <p class="section-desc">从失败中学习 —— 每个 Badcase 都是一次 Prompt 进化的机会</p>
+        <div class="badcase-list">
+            <div class="badcase-item">
+                <div class="badcase-header">
+                    <span class="badcase-type">JSON 截断</span>
+                    <span class="badcase-severity severity-high">严重</span>
+                </div>
+                <h4>LLM 输出 JSON 时在特定长度后截断</h4>
+                <p><strong>问题：</strong>当要求 LLM 输出较长 JSON 时，输出在约 2000 字符后突然截断，导致解析失败。</p>
+                <p><strong>根因：</strong>max_tokens 设置过小 + LLM 倾向在 JSON 末尾添加注释导致超限。</p>
+                <p><strong>解决：</strong>将 max_tokens 从 2048 提升至 4096；在 Prompt 中明确禁止输出 JSON 以外内容；增加 JSON 完整性校验 + 自动重试机制。成功率从 40% 提升至 90%。</p>
+            </div>
+
+            <div class="badcase-item">
+                <div class="badcase-header">
+                    <span class="badcase-type">字段漂移</span>
+                    <span class="badcase-severity severity-mid">中等</span>
+                </div>
+                <h4>结构化输出字段名不一致</h4>
+                <p><strong>问题：</strong>要求输出 {"title": ..., "content": ...}，LLM 有时输出 {"标题": ..., "内容": ...}。</p>
+                <p><strong>根因：</strong>Prompt 中使用中文描述字段，LLM 倾向用中文 key。</p>
+                <p><strong>解决：</strong>Prompt 中用 JSON Schema 明确约束字段名和类型；增加字段名校验 + 自动映射兜底。字段匹配率从 30% 提升至 85%。</p>
+            </div>
+
+            <div class="badcase-item">
+                <div class="badcase-header">
+                    <span class="badcase-type">召回遗漏</span>
+                    <span class="badcase-severity severity-mid">中等</span>
+                </div>
+                <h4>RAG 检索召回率不足</h4>
+                <p><strong>问题：</strong>用户问"怎么做竞品分析"，知识库中有相关内容但未召回。</p>
+                <p><strong>根因：</strong>TF-IDF 基于词频匹配，"竞品分析" vs "竞争对手分析" 词汇不重叠。</p>
+                <p><strong>解决：</strong>增加同义词扩展 + query 改写；将 ngram_range 从 (1,1) 调整为 (1,2) 捕获短语级语义。召回率提升约 20%。</p>
+            </div>
+
+            <div class="badcase-item">
+                <div class="badcase-header">
+                    <span class="badcase-type">意图混淆</span>
+                    <span class="badcase-severity severity-low">轻微</span>
+                </div>
+                <h4>多轮对话中上下文丢失</h4>
+                <p><strong>问题：</strong>用户追问"那它的价格呢"，Agent 无法关联上文的"它"指代什么。</p>
+                <p><strong>根因：</strong>每轮检索独立，未携带对话历史。</p>
+                <p><strong>解决：</strong>增加意图识别 + 指代消解模块；将最近 3 轮对话作为上下文注入检索 query。多轮准确率从 45% 提升至 72%。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>🚀 何仕凌 · AI Native Product Manager</p>
+            <p class="footer-desc">用 Vibe Coding 的方式构建 AI 产品 · 持续迭代中</p>
+            <div class="footer-links">
+                <a href="#home">回到顶部</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
